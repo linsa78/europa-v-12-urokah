@@ -179,9 +179,9 @@ li {
 
 .person-card img {
   width: 100%;
-  height: 220px;
+  height: 280px;
   object-fit: cover;
-  object-position: top;
+  object-position: center 18%;
   background: #e2e8f0;
 }
 
@@ -246,6 +246,9 @@ li {
   border-radius: var(--radius);
   box-shadow: var(--shadow);
   border: 1px solid var(--border);
+  overflow: visible;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
 }
 
 .timeline-item::before {
@@ -265,6 +268,12 @@ li {
   color: var(--primary);
   font-size: 1.05rem;
   margin-bottom: 0.35rem;
+}
+
+.timeline-item p {
+  margin: 0;
+  line-height: 1.55;
+  word-break: break-word;
 }
 
 /* Map / image figure */
