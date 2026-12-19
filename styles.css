@@ -220,19 +220,19 @@ li {
   color: var(--primary);
 }
 
-/* Timeline */
+/* Timeline - fixed alignment */
 .timeline {
   position: relative;
-  padding-left: 2rem;
+  padding-left: 2.5rem;
   margin: 2rem 0;
 }
 
 .timeline::before {
   content: '';
   position: absolute;
-  left: 7px;
-  top: 8px;
-  bottom: 8px;
+  left: 11px;
+  top: 0;
+  bottom: 0;
   width: 3px;
   background: var(--primary);
   border-radius: 2px;
@@ -254,13 +254,15 @@ li {
 .timeline-item::before {
   content: '';
   position: absolute;
-  left: -1.85rem;
-  top: 1.3rem;
-  width: 13px;
-  height: 13px;
+  left: -2.15rem;
+  top: 1.25rem;
+  width: 15px;
+  height: 15px;
   background: var(--accent);
   border: 3px solid var(--primary);
   border-radius: 50%;
+  box-sizing: border-box;
+  z-index: 2;
 }
 
 .timeline-item .year {
